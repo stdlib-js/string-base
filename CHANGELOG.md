@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-18)
+## Unreleased (2026-12-29)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273)
 -   [`4c83379`](https://github.com/stdlib-js/stdlib/commit/4c8337989191231862b5c98dbdffe492b827c7c0) - ensure support for empty replacement strings [(#16553)](https://github.com/stdlib-js/stdlib/pull/16553)
 
 </section>
@@ -20,9 +21,9 @@
 
 ### Closed Issues
 
-A total of 2 issues were closed in this release:
+A total of 3 issues were closed in this release:
 
-[#14920](https://github.com/stdlib-js/stdlib/issues/14920), [#16547](https://github.com/stdlib-js/stdlib/issues/16547)
+[#14920](https://github.com/stdlib-js/stdlib/issues/14920), [#16201](https://github.com/stdlib-js/stdlib/issues/16201), [#16547](https://github.com/stdlib-js/stdlib/issues/16547)
 
 </section>
 
@@ -34,6 +35,8 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - **fix:** guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273) _(by Philipp Burckhardt)_
+-   [`a77504b`](https://github.com/stdlib-js/stdlib/commit/a77504bde228793b32171d34fa2c4c39e84bea06) - **chore:** fix JavaScript lint errors [(#16202)](https://github.com/stdlib-js/stdlib/pull/16202) _(by Kratos)_
 -   [`4c83379`](https://github.com/stdlib-js/stdlib/commit/4c8337989191231862b5c98dbdffe492b827c7c0) - **fix:** ensure support for empty replacement strings [(#16553)](https://github.com/stdlib-js/stdlib/pull/16553) _(by Aditya Kumar)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`27a9ec9`](https://github.com/stdlib-js/stdlib/commit/27a9ec959464c955dd9bbfd04f15b3078976b30e) - **docs:** fix example and output description [(#16255)](https://github.com/stdlib-js/stdlib/pull/16255) _(by Philipp Burckhardt)_
@@ -59,12 +62,13 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Athan Reines
 -   Kanika Sharma
 -   Karan Anand
+-   Kratos
 -   Philipp Burckhardt
 -   Uday Kakade
 
